@@ -4,7 +4,7 @@
   },
   "devDependencies": {
     "@commitlint/config-conventional": "^19.2.2",
-    "cypress": "^13.8.1",
+    "cypress": "^16.5.0",
     "cypress-multi-reporters": "^1.2.3",
     "eslint": "^9.3.0",
     "eslint-plugin-chai-friendly": "^0.7.4",
@@ -14,7 +14,7 @@
     "mocha": "^10.4.0"
   },
   "dependencies": {
-    "mochawesome": "^7.1.3",
+    "mochawesome": "^8.1.1",
     "mochawesome-report-generator": "^6.2.0",
     "test": "^3.3.0"
   }
